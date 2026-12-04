@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<ruleset name="woo-one-click-upsell-funnel">
+	<description>Rules live in the central WPSwings standard (wp-dev-env/quality). Existing findings are in phpcs.baseline.xml.</description>
+	<file>.</file>
+	<rule ref="WPSwings"/>
+	<config name="testVersion" value="7.0-"/>
+	<config name="minimum_wp_version" value="5.5.0"/>
+	<rule ref="WordPress.WP.I18n"><properties><property name="text_domain" type="array">
+		<element value="woo-one-click-upsell-funnel"/>
+	</property></properties></rule>
+</ruleset>

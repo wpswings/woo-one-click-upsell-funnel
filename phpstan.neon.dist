@@ -1,0 +1,25 @@
+# Rules live in the central config (wp-dev-env/quality/phpstan/wpswings.neon).
+# Existing findings are in phpstan-baseline.neon; raise the level as the baseline shrinks.
+includes:
+    - /opt/wpenv-tools/phpstan/wpswings.neon
+    - phpstan-baseline.neon
+
+parameters:
+    level: 5
+    phpVersion: 70100
+    paths:
+        - .
+    excludePaths:
+        analyse:
+            # Errors no baseline can hold (a parent class from another plugin, e.g. Elementor, has no stubs).
+            - page-builders/elementor/elementor-widget/assets/widgets/class-upsell-accept.php
+            - page-builders/elementor/elementor-widget/assets/widgets/class-upsell-desc.php
+            - page-builders/elementor/elementor-widget/assets/widgets/class-upsell-forms.php
+            - page-builders/elementor/elementor-widget/assets/widgets/class-upsell-image.php
+            - page-builders/elementor/elementor-widget/assets/widgets/class-upsell-price.php
+            - page-builders/elementor/elementor-widget/assets/widgets/class-upsell-quantity.php
+            - page-builders/elementor/elementor-widget/assets/widgets/class-upsell-reject.php
+            - page-builders/elementor/elementor-widget/assets/widgets/class-upsell-short-desc.php
+            - page-builders/elementor/elementor-widget/assets/widgets/class-upsell-star-review.php
+            - page-builders/elementor/elementor-widget/assets/widgets/class-upsell-title.php
+            - page-builders/elementor/elementor-widget/assets/widgets/class-upsell-variations.php

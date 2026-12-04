@@ -1,0 +1,18 @@
+[
+  [
+    "README.txt",
+    "outdated_tested_upto_header"
+  ],
+  [
+    "phpcs.xml.dist",
+    "application_detected"
+  ],
+  [
+    "phpstan.neon.dist",
+    "application_detected"
+  ],
+  [
+    "woocommerce-one-click-upsell-funnel.php",
+    "plugin_header_tested_up_to_not_allowed"
+  ]
+]

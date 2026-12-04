@@ -1,0 +1,277 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Function wpswocuf_upsell_lite_elementor_plugin_active not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: admin/partials/woocommerce-one-click-upsell-funnel-pro-admin-display.php
+
+		-
+			message: '#^Call to function is_array\(\) with array\{wpswocuf_ga_account_id\: array\{name\: ''ga_account_id'', label\: ''Google Analytics ID'', type\: ''text'', required\: true, attribute_description\: mixed, placeholder\: mixed, value\: mixed\}, wpswocuf_enable_basecode\: array\{name\: ''enable_ga_gst'', label\: ''Enable Global Site…'', type\: ''checkbox'', required\: false, attribute_description\: mixed, note\: mixed, value\: mixed\}, wpswocuf_enable_purchase_event\: array\{name\: ''enable_purchase…'', label\: ''Enable Purchase…'', type\: ''checkbox'', required\: false, attribute_description\: mixed, note\: mixed, value\: mixed\}\} will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: admin/reporting-and-tracking/templates/ga-settings.php
+
+		-
+			message: '#^Constant wpswocuf_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: admin/reporting-and-tracking/templates/ga-settings.php
+
+		-
+			message: '#^Function wpswocuf_upsell_lite_wc_help_tip not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: admin/reporting-and-tracking/templates/ga-settings.php
+
+		-
+			message: '#^Result of \|\| is always true\.$#'
+			identifier: booleanOr.alwaysTrue
+			count: 1
+			path: admin/reporting-and-tracking/templates/ga-settings.php
+
+		-
+			message: '#^Variable \$wpswocuf_google_analytics_fields in empty\(\) always exists and is not falsy\.$#'
+			identifier: empty.variable
+			count: 1
+			path: admin/reporting-and-tracking/templates/ga-settings.php
+
+		-
+			message: '#^Variable \$wpswocuf_upsell_ga_analytics_config in empty\(\) always exists and is not falsy\.$#'
+			identifier: empty.variable
+			count: 1
+			path: admin/reporting-and-tracking/templates/ga-settings.php
+
+		-
+			message: '#^Call to function is_array\(\) with array\{wpswocuf_pixel_account_id\: array\{name\: ''pixel_account_id'', label\: ''Fb Pixel ID'', type\: ''text'', required\: true, attribute_description\: mixed, note\: mixed, note_html\: ''https\://www…'', value\: mixed\}, wpswocuf_enable_pixel_basecode\: array\{name\: ''enable_pixel…'', label\: ''Enable Pixel Base…'', type\: ''checkbox'', required\: false, attribute_description\: mixed, note\: mixed, value\: mixed\}, wpswocuf_enable_purchase_event\: array\{name\: ''enable_purchase…'', label\: ''Enable Purchase…'', type\: ''checkbox'', required\: false, attribute_description\: mixed, note\: mixed, value\: mixed\}\} will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: admin/reporting-and-tracking/templates/pixel-settings.php
+
+		-
+			message: '#^Constant wpswocuf_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: admin/reporting-and-tracking/templates/pixel-settings.php
+
+		-
+			message: '#^Function wpswocuf_upsell_lite_wc_help_tip not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: admin/reporting-and-tracking/templates/pixel-settings.php
+
+		-
+			message: '#^Result of \|\| is always true\.$#'
+			identifier: booleanOr.alwaysTrue
+			count: 1
+			path: admin/reporting-and-tracking/templates/pixel-settings.php
+
+		-
+			message: '#^Variable \$wpswocuf_google_analytics_fields in empty\(\) always exists and is not falsy\.$#'
+			identifier: empty.variable
+			count: 1
+			path: admin/reporting-and-tracking/templates/pixel-settings.php
+
+		-
+			message: '#^Variable \$wpswocuf_upsell_fb_pixel_config in empty\(\) always exists and is not falsy\.$#'
+			identifier: empty.variable
+			count: 1
+			path: admin/reporting-and-tracking/templates/pixel-settings.php
+
+		-
+			message: '#^Parameter \#1 \$text of function esc_html expects string, \(float\|int\) given\.$#'
+			identifier: argument.type
+			count: 1
+			path: admin/reporting-and-tracking/templates/reporting.php
+
+		-
+			message: '#^Constant wpswocuf_URL not found\.$#'
+			identifier: constant.notFound
+			count: 2
+			path: admin/reporting-and-tracking/templates/tracking-overview.php
+
+		-
+			message: '#^Call to method add_action\(\) on an unknown class Wpswocuf_Loader\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/class-woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Call to method run\(\) on an unknown class Wpswocuf_Loader\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/class-woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Class Wpswocuf_Upsell_Widget_Loader referenced with incorrect case\: wpswocuf_Upsell_Widget_Loader\.$#'
+			identifier: class.nameCase
+			count: 1
+			path: includes/class-woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Instantiated class Wpswocuf_I18n not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/class-woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Instantiated class Wpswocuf_Loader not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/class-woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Method Wpswocuf_Plugin\:\:get_loader\(\) has invalid return type Wpswocuf_Loader\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/class-woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Property Wpswocuf_Plugin\:\:\$loader has unknown class Wpswocuf_Loader as its type\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/class-woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Property Wpswocuf_Plugin\:\:\$onboard \(string\) does not accept WPSwings_Onboarding_Helper\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: includes/class-woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Call to function is_array\(\) with array\{''elementor/elementor\.php''\: ''Elementor''\} will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: page-builders/class-wps-upsell-widget-loader.php
+
+		-
+			message: '#^Constant wpswocuf_DIRPATH not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: page-builders/class-wps-upsell-widget-loader.php
+
+		-
+			message: '#^Method Wpswocuf_Upsell_Widget_Loader\:\:get_instance\(\) has invalid return type Widget\.$#'
+			identifier: class.notFound
+			count: 1
+			path: page-builders/class-wps-upsell-widget-loader.php
+
+		-
+			message: '#^Method Wpswocuf_Upsell_Widget_Loader\:\:get_instance\(\) should return Widget but returns stdClass\|Wpswocuf_Upsell_Widget_Loader\.$#'
+			identifier: return.type
+			count: 1
+			path: page-builders/class-wps-upsell-widget-loader.php
+
+		-
+			message: '#^PHPDoc tag @var for constant Wpswocuf_Upsell_Widget_Loader\:\:COMPATIBLE_BUILDERS with type stdClass is incompatible with value array\{''elementor/elementor\.php''\: ''Elementor''\}\.$#'
+			identifier: classConstant.phpDocType
+			count: 1
+			path: page-builders/class-wps-upsell-widget-loader.php
+
+		-
+			message: '#^Property Wpswocuf_Upsell_Widget_Loader\:\:\$active_builders \(stdClass\) in empty\(\) is not falsy\.$#'
+			identifier: empty.property
+			count: 1
+			path: page-builders/class-wps-upsell-widget-loader.php
+
+		-
+			message: '#^Property Wpswocuf_Upsell_Widget_Loader\:\:\$widgets has unknown class Woocommerce_Upsell_Widgets_Loader as its type\.$#'
+			identifier: class.notFound
+			count: 1
+			path: page-builders/class-wps-upsell-widget-loader.php
+
+		-
+			message: '#^Static property Wpswocuf_Upsell_Widget_Loader\:\:\$instance \(stdClass\) does not accept Wpswocuf_Upsell_Widget_Loader\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: page-builders/class-wps-upsell-widget-loader.php
+
+		-
+			message: '#^Variable \$builders in empty\(\) always exists and is not falsy\.$#'
+			identifier: empty.variable
+			count: 1
+			path: page-builders/class-wps-upsell-widget-loader.php
+
+		-
+			message: '#^Variable \$loader_file might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: page-builders/class-wps-upsell-widget-loader.php
+
+		-
+			message: '#^Constant ELEMENTOR_VERSION not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: page-builders/elementor/class-elementor-widget-loader.php
+
+		-
+			message: '#^Call to static method instance\(\) on an unknown class Elementor\\Plugin\.$#'
+			identifier: class.notFound
+			count: 11
+			path: page-builders/elementor/elementor-widget/class-elementor-widget.php
+
+		-
+			message: '#^Method ElementorUpsellWidgets\\Elementor_Widget\:\:instance\(\) has invalid return type ElementorUpsellWidgets\\Plugin\.$#'
+			identifier: class.notFound
+			count: 1
+			path: page-builders/elementor/elementor-widget/class-elementor-widget.php
+
+		-
+			message: '#^Property ElementorUpsellWidgets\\Elementor_Widget\:\:\$instance has unknown class ElementorUpsellWidgets\\Plugin as its type\.$#'
+			identifier: class.notFound
+			count: 1
+			path: page-builders/elementor/elementor-widget/class-elementor-widget.php
+
+		-
+			message: '#^Static property ElementorUpsellWidgets\\Elementor_Widget\:\:\$instance \(ElementorUpsellWidgets\\Plugin\) does not accept ElementorUpsellWidgets\\Elementor_Widget\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: page-builders/elementor/elementor-widget/class-elementor-widget.php
+
+		-
+			message: '#^Default value of the parameter \#1 \$v \(false\) of function wpswocuf_add_updatenow_notice\(\) is incompatible with type string\.$#'
+			identifier: parameter.defaultValue
+			count: 1
+			path: woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Default value of the parameter \#2 \$f \(false\) of function wpswocuf_add_updatenow_notice\(\) is incompatible with type string\.$#'
+			identifier: parameter.defaultValue
+			count: 1
+			path: woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Default value of the parameter \#3 \$d \(false\) of function wpswocuf_add_updatenow_notice\(\) is incompatible with type string\.$#'
+			identifier: parameter.defaultValue
+			count: 1
+			path: woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Parameter \#1 \$order_id of static method Automattic\\WooCommerce\\Utilities\\OrderUtil\:\:get_order_type\(\) expects int\|WC_Order\|WP_Post, string given\.$#'
+			identifier: argument.type
+			count: 3
+			path: woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Parameter \#1 \$post_id of function delete_post_meta expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Parameter \#1 \$post_id of function get_post_meta expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Parameter \#1 \$post_id of function update_post_meta expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: woocommerce-one-click-upsell-funnel.php
+
+		-
+			message: '#^Variable \$pagescreen might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: woocommerce-one-click-upsell-funnel.php
